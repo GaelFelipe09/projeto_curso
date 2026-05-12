@@ -1,3 +1,4 @@
+import {Link} from "react-router-dom"
 function Header (){
 
     return (
@@ -8,14 +9,17 @@ function Header (){
         </div>
         <nav className="headerMenu">
                 <ul>
-                    <li>Home</li>
-                    <li>Curso</li>
-                    <li>Disciplina Basica</li>
-                    <li>Disciplina Tecnica</li>
-                    <li>Equipe</li>
+                    <li><Link to="*">Home</Link></li>
+                    <li><Link to="/sobreCurso">Curso</Link></li>
+                    <li><Link to="/disciplinasCurriculares">Disciplina Curricular</Link></li>
+                    <li><Link to="/disciplinaTecnicas">Disciplina Tecnica</Link></li>
+                    <li><Link to="/equipe">Equipe</Link></li>
+                    <li><Link to="/ListarDisciplinaCurricular">ListarDisciplinaCurricular</Link></li>
+                    <li><Link to="/ListarDisciplinaTecnica">ListarDisciplinaTecnica</Link></li>
                 </ul>
             </nav>
            </header>
     )
+
 }
 export default Header;
